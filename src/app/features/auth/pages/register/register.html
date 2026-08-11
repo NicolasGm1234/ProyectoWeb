@@ -1,0 +1,29 @@
+<!-- register.html -->
+<div>
+    <div class = "logo">
+        <img src = "images/logo_inermotion.png" alt="Logo">
+    </div>
+
+    <div class = "card">
+        <h1 class = "card-title"> Registro </h1>
+        <form [formGroup]="form" (ngSubmit) = "registerForm()">
+            <div class ="input-user">
+                <input type="text" formControlName="user" placeholder="Ingresa tu correo">
+            </div>
+            <div class = "input-password">
+                <input type="password" formControlName="password" placeholder="Ingresa tu contraseña">
+            </div>
+            <div class = "input-password">
+                <input type="password" formControlName="confirmPassword" placeholder="Confirma tu contraseña">
+            </div>
+            <div class = "buttons">
+                <button type = "button" class="volverButton" (click) = "volver()">
+                    Volver
+                </button>
+                <button type = "submit" class="registerButton">
+                    Registrarse
+                </button>
+            </div>
+        </form>
+    </div>
+</div>

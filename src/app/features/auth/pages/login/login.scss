@@ -1,0 +1,103 @@
+:host{
+    display: block;
+    min-height: 100vh;
+    background-color: var(--color-background);
+}
+
+.logo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+
+    img{
+        width: 800px;
+        height: auto;
+    }
+}
+
+.card{
+    background-color:var(--color-surface);
+    border-radius: var(--radius-large);
+    display: flex;
+    flex-direction: column;
+    width: 20%;
+    margin: 0 auto;
+    padding: 8px;
+}
+
+.card-title{
+    text-align: center;
+    color: var(--color-text);
+    padding: 0px;
+}
+
+.input-user{
+    width: 100%;
+    margin-bottom: 8px;
+    position: relative;
+
+    input{
+        background-image: url('/images/user-icon.svg');
+        background-repeat: no-repeat;
+        background-position: 8px center;
+        background-size: 20px 20px;
+        width: 90%;
+        padding: 8px 8px 8px 32px;
+        height: 40px;
+        border-radius: var(--radius-small);
+        display: block;
+        margin: 0 auto;
+    }
+}
+
+.input-password{
+    width: 100%;
+    margin-bottom: 8px;
+    position: relative;
+
+    input{
+        background-image: url('/images/lock-icon.svg');
+        background-repeat: no-repeat;
+        background-position: 8px center;
+        background-size: 20px 20px;
+        width: 90%;
+        padding: 8px 8px 8px 32px;
+        height: 40px;
+        border-radius: var(--radius-small);
+        display: block;
+        margin: 0 auto;
+    }
+}
+
+.forgot-password{
+    display: block;
+    width: 90%;
+    margin: 0 auto;
+    color: var(--color-text);
+    font-size: 14px;
+}
+
+.buttons{
+    display: flex;
+    justify-content: space-between;
+    width: 90%;
+    margin: 0 auto;
+    margin-top: 16px;
+}
+
+.loginButton{
+    padding: 12px 18px; //espacio entre este y cosas alrededor//
+    color: var(--color-text);
+    background-color: var(--color-primary);
+    border: 1px solid var(--color-primary);
+    border-radius: 10px;
+}
+
+.registerButton{
+    padding: 12px 18px; //espacio entre este y cosas alrededor//
+    color: var(--color-text);
+    background-color: var(--color-background);
+    border: 1px solid var(--color-primary);
+    border-radius: 10px;
+}

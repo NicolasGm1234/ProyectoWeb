@@ -1,0 +1,26 @@
+<div>
+    <div class = "logo">
+        <img src = "images/logo_inermotion.png" alt="Logo">
+    </div>
+
+    <div class = "card">
+        <h1 class = "card-title">Inicio de sesión </h1>
+        <form [formGroup]="form" (ngSubmit) = "loginForm()">
+            <div class ="input-user">
+                <input type="text" formControlName="user" placeholder="Ingresa tu correo">
+            </div>
+            <div class = "input-password">
+                <input type="password" formControlName="password" placeholder="Ingresa tu contraseña">
+            </div>
+            <a (click) = "forgotPassword()" class = "forgot-password">¿Olvidaste tu contraseña?</a>
+            <div class = "buttons">
+                <button type = "button" class="registerButton" (click) = "register()">
+                    Registrarse
+                </button>
+                <button type = "submit" class="loginButton">
+                    Inicio de sesión
+                </button>
+            </div>
+        </form>
+    </div>
+</div>
